@@ -2,7 +2,7 @@
 
 ![Curso](https://img.shields.io/badge/CURSO-MECATRÓNICA%204250-blue?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/PLATFORM-ARDUINO%20UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![CAD](https://img.shields.io/badge/CAD-MODELADO%203D%20%2F%20CORTE%20LÁSER-orange?style=for-the-badge)
+![CAD](https://img.shields.io/badge/CADCORTE%20LÁSER-orange?style=for-the-badge)
 ![Language](https://img.shields.io/badge/LANGUAGE-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 ---
