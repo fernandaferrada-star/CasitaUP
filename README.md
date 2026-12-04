@@ -51,10 +51,9 @@ Este repositorio contiene toda la documentación y archivos del proyecto, organi
 
 | Directorio | Descripción |
 | :--- | :--- |
-| 📐 [CAD](./CAD) | **Modelos y Planos:** Modelos 3D utilizados para el diseño mecánico y distribución de componentes en dos niveles, junto con los planos 2D/vectores utilizados para el corte láser en MDF. |
-| 💻 [Código](./Código) | **Firmware y Lógica:** Código del proyecto (`.ino`) con la implementación del filtro complementario, controlador PID y rutinas de protección por ángulo límite. |
-| 🔌 [Diagramas](./Diagramas) | **Esquemas y Control:** Diagrama esquemático electrónico de las conexiones físicas y parámetros de sintonización Ziegler-Nichols del sistema de control implementado. |
-| 🎥 [Audiovisual](./Audiovisual) | **Evidencia Experimental:** Registros multimedia (videos, fotografías del prototipo final y póster del proyecto) que documentan los avances y resultados experimentales. |
+| 📐 [CAD](./CAD) | **Modelos y Planos:** Modelos 3D utilizados para el diseño mecánico y distribución de componentes en dos niveles. |
+| 💻 [Código](./Código) | **Firmware y Lógica:** Código del proyecto (`.ino`), controlador PID y rutinas de protección por ángulo límite. |
+| 🎥 [Audiovisual](./Audiovisual) | **Evidencia Experimental:** Registros multimedia. |
 
 ---
 
