@@ -43,7 +43,7 @@
 
 **CasitaUP** es un prototipo mecatrónico basado en la dinámica de un **péndulo invertido sobre dos ruedas**, cuya estructura exterior rinde homenaje a la icónica casa de la película *"Up"*. El desafío principal consiste en contrarrestar la inestabilidad natural del sistema mediante una arquitectura de control automático que mantenga el chasis erguido de forma autónoma.
 
-Para resolver el balanceo en tiempo real, el robot integra una unidad inercial **MPU-6050** que obtiene mediciones de aceleración y velocidad angular. Esta señal alimenta a un controlador **PID** programado en **Arduino UNO** (ajustado experimentalmente bajo el criterio de Ziegler-Nichols con $K_p = 28,8$, $K_i = 288$ y $K_d = 0,72$), encargado de modular el sentido y la velocidad de dos motores DC mediante un driver **L298N**. Todo el hardware se distribuye en dos pisos dentro de un chasis de MDF cortado con láser —optimizando el centro de gravedad con las baterías en la base— e incorpora protecciones por software que topan el ciclo de trabajo PWM en `150` y apagan la tracción si la inclinación supera los `45°`
+Para resolver el balanceo en tiempo real, el robot integra una unidad inercial **MPU-6050** que obtiene mediciones de aceleración y velocidad angular. Esta señal alimenta a un controlador **PID** programado en **Arduino UNO** (ajustado experimentalmente bajo el criterio de Ziegler-Nichols con $K_p = 28,8$, $K_i = 288$ y $K_d = 0,72$), encargado de modular el sentido y la velocidad de dos motores DC mediante un driver **L298N**. Todo el hardware se distribuye en dos pisos dentro de un chasis de MDF cortado con láser —optimizando el centro de gravedad con las baterías en la base y apagan la tracción si la inclinación supera los `45°`
 
 ## 📁 Estructura del Repositorio
 
