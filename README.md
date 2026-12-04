@@ -22,7 +22,7 @@
 ## 🖼️ Registro Visual del Prototipo
 
 <p align="center">
-  <img src="prototipo.jpg" alt="Vista general de CasitaUP" width="450">
+  <img src="prototipo.jpeg" alt="Vista general de CasitaUP" width="450">
   <br>
   <em>Figura 1: Vista general de CasitaUP, robot auto-balancín con chasis de MDF cortado con láser inspirado en la película "Up".</em>
 </p>
